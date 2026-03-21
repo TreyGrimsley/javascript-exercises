@@ -9,7 +9,14 @@
 
 // Add your code right below, good luck!
 
-
+const firstName = "Carlos";
+const lastName = "Stevenson";
+const fullName = "Carlos Stevenson"
+const age = 1965 - 1947;
+const thisYear = 1965;
+const birthYear = 1947;
+const greeting = "Hello! My name is " + fullName + " and I am " + (thisYear - birthYear) + " years old.";
+console.log(greeting);
 
 
 
